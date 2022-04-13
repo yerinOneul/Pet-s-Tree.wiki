@@ -154,7 +154,7 @@ As above, Request information about abandoned animals is only possible when logg
 ![image](https://user-images.githubusercontent.com/68338919/160617326-19359877-d09a-45d6-bcac-1cac242156e7.png)
 ![image](https://user-images.githubusercontent.com/68338919/160617448-ac81a890-67fc-492d-babd-7ab57447a4f3.png)
 
-3.4.5	Behavioral Model
+### Behavioral Model
 **Data-driven**
 Activity diagram of log-in function
 
